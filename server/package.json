@@ -1,0 +1,28 @@
+{
+  "name": "collab-editor-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "dev:ws": "nodemon src/ws-server.js",
+    "db:migrate": "node src/migrations/migrate.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "lib0": "^0.2.93",
+    "pg": "^8.11.5",
+    "uuid": "^9.0.1",
+    "ws": "^8.17.0",
+    "y-protocols": "^1.0.6",
+    "y-websocket": "^1.5.4",
+    "yjs": "^13.6.18"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
