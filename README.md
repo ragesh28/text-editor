@@ -6,8 +6,8 @@ A high-performance, real-time collaborative text editor designed for seamless mu
 
 ## 🚀 Live Demo & Video Links
 
-- **Live Application:** [Insert Render URL Here]
-- **Demo Video:** [Insert YouTube Link Here]
+- **Live Application:** [https://text-editor-faw5.onrender.com](https://text-editor-faw5.onrender.com/)
+- **Demo Video:** [https://www.loom.com/share/5da90256f1e84135b36d18b4baa81449](https://www.loom.com/share/5da90256f1e84135b36d18b4baa81449)
 
 ---
 
