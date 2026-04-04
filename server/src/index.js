@@ -74,8 +74,8 @@ async function start() {
     // Attach Yjs WebSockets to the Express HTTP Server
     setupAppWebsockets(server);
 
-    server.listen(PORT, () => {
-      console.log(`[server] Listening on port ${PORT}`);
+    server.listen(PORT, '0.0.0.0', () => {
+      console.log(`[server] Listening on 0.0.0.0:${PORT}`);
     });
   } catch (err) {
     console.error('[server] Failed to start:', err.message);
