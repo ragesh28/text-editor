@@ -67,7 +67,7 @@ export default function DocumentList() {
       <header className="doc-list-header">
         <div className="doc-list-header-inner">
           <h1 className="logo">
-            <img src="/logo.png" alt="CollabEdit Logo" className="logo-img" /> CollabEdit
+            <span className="logo-icon">✦</span> CollabEdit
           </h1>
           <p className="subtitle">Real-time collaborative editing</p>
         </div>
