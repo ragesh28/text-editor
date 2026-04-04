@@ -35,6 +35,7 @@ export default function Toolbar({ editor }) {
           key={btn.id}
           id={btn.id}
           className={`${btn.className}${btn.isActive ? ' is-active' : ''}`}
+          onMouseDown={(e) => e.preventDefault()}
           onClick={btn.command}
           title={btn.title}
           type="button"
@@ -49,6 +50,7 @@ export default function Toolbar({ editor }) {
       <button
         id="btn-h1"
         className={`toolbar-btn${editor.isActive('heading', { level: 1 }) ? ' is-active' : ''}`}
+        onMouseDown={(e) => e.preventDefault()}
         onClick={() => editor.chain().focus().toggleHeading({ level: 1 }).run()}
         title="Heading 1"
         type="button"
@@ -58,6 +60,7 @@ export default function Toolbar({ editor }) {
       <button
         id="btn-h2"
         className={`toolbar-btn${editor.isActive('heading', { level: 2 }) ? ' is-active' : ''}`}
+        onMouseDown={(e) => e.preventDefault()}
         onClick={() => editor.chain().focus().toggleHeading({ level: 2 }).run()}
         title="Heading 2"
         type="button"
@@ -71,6 +74,7 @@ export default function Toolbar({ editor }) {
       <button
         id="btn-bullet-list"
         className={`toolbar-btn${editor.isActive('bulletList') ? ' is-active' : ''}`}
+        onMouseDown={(e) => e.preventDefault()}
         onClick={() => editor.chain().focus().toggleBulletList().run()}
         title="Bullet List"
         type="button"
@@ -80,6 +84,7 @@ export default function Toolbar({ editor }) {
       <button
         id="btn-ordered-list"
         className={`toolbar-btn${editor.isActive('orderedList') ? ' is-active' : ''}`}
+        onMouseDown={(e) => e.preventDefault()}
         onClick={() => editor.chain().focus().toggleOrderedList().run()}
         title="Numbered List"
         type="button"
